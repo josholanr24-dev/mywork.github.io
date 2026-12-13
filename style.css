@@ -1,0 +1,36 @@
+body {
+  /* Layout & centering */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+
+  /* Combined aesthetic background: dot pattern over a soft gradient */
+  background-color: #f8fafc;
+  background-image: 
+    radial-gradient(rgba(100, 116, 139, 0.25) 1px, transparent 1px),
+    linear-gradient(135deg, #fdfbfb 0%, #e2e8f0 100%);
+  background-size: 20px 20px, 100% 100%;
+}
+
+/* Styling for your box */
+.box {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.col1 {
+  background-color: #8ec5fc;
+}
+
+/* Styling for your p5.js canvas */
+canvas {
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
